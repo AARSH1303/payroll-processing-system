@@ -1,0 +1,29 @@
+{
+  "listeners": [
+    {
+      "address": "0.0.0.0",
+      "port": 8080,
+      "https": false
+    }
+  ],
+  "app": {
+    "threads_num": 4,
+    "enable_session": false,
+    "session_timeout": 0,
+    "document_root": "",
+    "upload_path": "./uploads",
+    "max_connection_num": 1000,
+    "max_connection_num_per_ip": 100,
+    "idle_connection_timeout": 60,
+    "reuse_port": true,
+    "keepalive_requests": 100,
+    "pipelining_requests": 0
+  },
+  "log": {
+    "log_path": "./logs",
+    "logfile_base_name": "payroll",
+    "log_size_limit": 104857600,
+    "log_level": "INFO"
+  },
+  "plugins": []
+}

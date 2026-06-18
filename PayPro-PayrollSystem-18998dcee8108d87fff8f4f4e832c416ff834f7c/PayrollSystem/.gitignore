@@ -1,0 +1,34 @@
+# Build directories
+build/
+cmake-build-*/
+*.cmake
+CMakeCache.txt
+CMakeFiles/
+
+# Compiled binaries
+*.exe
+*.out
+*.app
+bin/
+
+# Environment — never commit real credentials
+.env
+
+# Logs
+logs/
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln.docinfo
+
+# Object files
+*.o
+*.obj
+
+# Windows
+Thumbs.db
+Desktop.ini
